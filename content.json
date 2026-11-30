@@ -1,0 +1,406 @@
+{
+  "revision": 2,
+  "updatedAt": "2026-11-30T11:46:38.585Z",
+  "data": {
+    "content": {
+      "geral.logo": "",
+      "geral.primaryColor": "#102d42",
+      "geral.accentColor": "#b68a44",
+      "geral.dioceseUrl": "https://www.diocesedetiangua.org/",
+      "geral.sourceUrl": "https://www.diocesedetiangua.org/paroquia/par%C3%B3quia-s%C3%A3o-vicente-de-paulo",
+      "geral.sourceLabel": "Fonte: Diocese de Tianguá",
+      "geral.footerText": "Uma comunidade de portas abertas.\nFé, caridade e comunhão em Araticum.",
+      "geral.footerParishTitle": "Viva a paróquia",
+      "geral.footerFaithTitle": "Para o seu dia",
+      "geral.footerContactTitle": "Encontre a gente",
+      "geral.contactButton": "Fale conosco",
+      "geral.navHome": "Início",
+      "geral.navParish": "A paróquia",
+      "geral.navAgenda": "Agenda",
+      "geral.navFaith": "Vida de fé",
+      "geral.navShop": "Loja",
+      "geral.navMusic": "Músicas",
+      "inicio.heroEyebrow": "BEM-VINDO À NOSSA COMUNIDADE",
+      "inicio.heroTitle": "Fé que acolhe.\nCaridade que\ntransforma.",
+      "inicio.heroDescription": "Em Araticum, caminhamos juntos na oração,\nna partilha e no serviço ao próximo.",
+      "inicio.heroImage": "/images/igreja-araticum.png",
+      "inicio.heroImageAlt": "Celebração em frente à Igreja Matriz de São Vicente de Paulo, iluminada à noite, em Araticum",
+      "inicio.heroPrimaryButton": "Horários de missas",
+      "inicio.heroSecondaryButton": "Conheça a paróquia",
+      "inicio.showQuickLinks": "true",
+      "inicio.quickAgenda": "Encontre sua celebração",
+      "inicio.quickFaith": "Alimente a sua fé",
+      "inicio.quickShop": "Artigos da secretaria",
+      "inicio.quickMusic": "Cante com a comunidade",
+      "inicio.quickContact": "Estamos para acolher",
+      "inicio.showAgenda": "true",
+      "inicio.agendaEyebrow": "CELEBRAR EM COMUNIDADE",
+      "inicio.agendaTitle": "Nos encontramos na fé.",
+      "inicio.agendaDescription": "Acompanhe as missas, os encontros e a caminhada das nossas comunidades.",
+      "inicio.dailyEyebrow": "UM MOMENTO COM DEUS",
+      "inicio.dailyTitle": "A Palavra que\nilumina o seu dia.",
+      "inicio.dailyDescription": "Reserve um instante para escutar, refletir e renovar a esperança.",
+      "inicio.dailyButton": "Acompanhar a liturgia",
+      "inicio.dailyNote": "Leituras e Evangelho · Edições CNBB",
+      "inicio.showNotices": "true",
+      "inicio.noticesEyebrow": "VIDA PAROQUIAL",
+      "inicio.noticesTitle": "Nossa comunidade acontece aqui.",
+      "inicio.participateEyebrow": "FAÇA PARTE",
+      "inicio.participateTitle": "Há um lugar\npara você.",
+      "inicio.participateDescription": "Coloque seus dons a serviço. Conheça os caminhos para participar da vida paroquial.",
+      "inicio.showAbout": "true",
+      "inicio.aboutImage": "/images/igreja-araticum.png",
+      "inicio.aboutImageAlt": "Fachada da Igreja Matriz de São Vicente de Paulo",
+      "inicio.aboutCaption": "NOSSA CASA, NOSSA FÉ",
+      "inicio.aboutEyebrow": "SÃO VICENTE DE PAULO",
+      "inicio.aboutTitle": "Uma história de fé.\nUm futuro de comunhão.",
+      "inicio.aboutText": "Somos a Paróquia São Vicente de Paulo, em Araticum, Ubajara. Um povo reunido pela fé e inspirado pela caridade, com portas abertas para acolher, celebrar e servir.",
+      "inicio.aboutText2": "Nossa caminhada continua na matriz e em cada comunidade, nos pequenos gestos de cuidado e no compromisso com o próximo.",
+      "inicio.showCommunities": "true",
+      "inicio.communitiesEyebrow": "UNIDOS PELA MESMA FÉ",
+      "inicio.communitiesTitle": "Uma paróquia.\nMuitos lugares de encontro.",
+      "inicio.showShop": "true",
+      "inicio.shopEyebrow": "ARTIGOS RELIGIOSOS",
+      "inicio.shopTitle": "A fé nos pequenos detalhes.",
+      "inicio.shopDescription": "Um espaço para conhecer os artigos disponíveis na secretaria e escolher com carinho.",
+      "inicio.shopCaption": "SINAIS DE FÉ, PRESENTES DE CARINHO",
+      "inicio.showContact": "true",
+      "inicio.contactTitle": "Precisa conversar com a secretaria?",
+      "inicio.contactDescription": "Informações, sacramentos, intenções e acolhimento.",
+      "paroquia.label": "A paróquia",
+      "paroquia.title": "Uma comunidade feita de fé e de gente.",
+      "paroquia.description": "Em Araticum, nossa história se renova a cada encontro, a cada celebração e a cada gesto de caridade.",
+      "paroquia.image": "/images/igreja-araticum.png",
+      "paroquia.imageAlt": "Igreja Matriz São Vicente de Paulo",
+      "paroquia.identityEyebrow": "NOSSA IDENTIDADE",
+      "paroquia.identityTitle": "São Vicente de Paulo.\nFé vivida no serviço.",
+      "paroquia.identityText": "Acolher, celebrar e cuidar: esta é a inspiração para nossa caminhada. Nossa paróquia pertence à Diocese de Tianguá e reúne a matriz e as comunidades de Araticum e localidades próximas.",
+      "paroquia.identityText2": "Este portal é um ponto de encontro para quem quer acompanhar a vida paroquial, encontrar informações e participar.",
+      "paroquia.foundingText": "Paróquia criada em 13 de julho de 2024",
+      "paroquia.historyEyebrow": "NOSSA CAMINHADA",
+      "paroquia.historyTitle": "Uma história que continua.",
+      "paroquia.historySourceLabel": "Centro Paroquial",
+      "paroquia.historySourceUrl": "https://www.diocesedetiangua.org/noticias/par%C3%B3quia-s%C3%A3o-vicente-de-paulo-inaugura-novo-centro-paroquial-em-araticum",
+      "paroquia.participateEyebrow": "VIVER EM COMUNIDADE",
+      "paroquia.participateTitle": "Sua presença faz parte desta história.",
+      "paroquia.participateDescription": "Descubra as comunidades e converse com a secretaria para encontrar uma forma de participar.",
+      "agenda.label": "Missas e agenda",
+      "agenda.title": "Tempo de celebrar. Tempo de estar juntos.",
+      "agenda.description": "Encontre as celebrações da matriz, a programação das comunidades e os encontros da paróquia.",
+      "agenda.showReference": "true",
+      "agenda.referenceTitle": "HORÁRIOS DE REFERÊNCIA",
+      "agenda.referenceNote": "Horários publicados pela Diocese. Confirme o local de cada celebração e possíveis alterações com a secretaria.",
+      "agenda.referenceSourceLabel": "Consultar cadastro diocesano",
+      "agenda.referenceSourceUrl": "https://www.diocesedetiangua.org/horarios-de-missas",
+      "agenda.emptyTitle": "Nossa agenda está sendo organizada.",
+      "agenda.emptyText": "A programação confirmada da matriz e das comunidades aparecerá aqui. Enquanto isso, fale com a secretaria para combinar sua visita.",
+      "agenda.helpTitle": "Vai visitar uma comunidade?",
+      "agenda.helpText": "Confirme o local e o horário antes de sair. Celebrações especiais podem alterar a programação.",
+      "liturgia.label": "Vida de fé",
+      "liturgia.title": "Uma pausa. Uma Palavra. Um novo olhar.",
+      "liturgia.description": "Encontre a liturgia, o Evangelho, orações e inspirações para caminhar com Deus todos os dias.",
+      "liturgia.featureTitle": "Liturgia de hoje",
+      "liturgia.featureText": "Leia as leituras, acompanhe o salmo e medite o Evangelho no portal das Edições CNBB.",
+      "liturgia.sourceUrl": "https://liturgiadiaria.edicoescnbb.com.br/",
+      "liturgia.sourceButton": "Ler a liturgia na CNBB",
+      "liturgia.embedTitle": "Liturgia diária · Edições CNBB",
+      "liturgia.embedUrl": "https://liturgiadiaria.edicoescnbb.com.br/app/externo/cnbb/cnbb.php",
+      "liturgia.prayerEyebrow": "UM INSTANTE DE ORAÇÃO",
+      "liturgia.prayerTitle": "Que a nossa fé se torne cuidado.",
+      "liturgia.prayerText": "Senhor, abre nossos olhos para quem precisa de acolhida. Dá-nos um coração generoso, mãos prontas para servir e coragem para levar esperança aonde estivermos. Que cada gesto de hoje seja uma expressão do teu amor. Amém.",
+      "liturgia.prayerCredit": "Oração de acolhida do portal",
+      "loja.label": "Loja da secretaria",
+      "loja.title": "Pequenos sinais de uma grande fé.",
+      "loja.description": "Conheça os artigos religiosos da nossa secretaria. Consulte a disponibilidade e combine a retirada com a equipe.",
+      "loja.catalogTitle": "Catálogo da secretaria paroquial",
+      "loja.pickupNote": "Atendimento e retirada combinados com a secretaria",
+      "loja.emptyTitle": "O catálogo está sendo preparado com carinho.",
+      "loja.emptyText": "Em breve, você encontrará aqui fotos, preços e a disponibilidade dos artigos. Para saber o que já está na secretaria, entre em contato.",
+      "loja.step1Title": "Encontre seu artigo",
+      "loja.step1Text": "Explore as categorias e veja os detalhes.",
+      "loja.step2Title": "Fale com a secretaria",
+      "loja.step2Text": "Confirme valor, disponibilidade e retirada.",
+      "loja.step3Title": "Retire na paróquia",
+      "loja.step3Text": "Combine o melhor horário com a equipe.",
+      "musicas.label": "Músicas e materiais",
+      "musicas.title": "Quando a comunidade canta, a fé se encontra.",
+      "musicas.description": "Áudios, cifras e partituras para rezar, ensaiar e participar das celebrações.",
+      "musicas.sourceNote": "Os materiais são disponibilizados pelas fontes indicadas. Consulte os créditos e as condições de uso na página de origem. A equipe de liturgia orienta a escolha dos cantos para cada celebração.",
+      "musicas.materialTitle": "Subsídios da CNBB",
+      "musicas.materialText": "Materiais para formação e vida litúrgica.",
+      "musicas.materialUrl": "https://www.cnbb.org.br/downloads/",
+      "musicas.libraryTitle": "Acervo de música litúrgica",
+      "musicas.libraryText": "Outros materiais da CNBB Sul 4.",
+      "musicas.libraryUrl": "https://cnbbsul4.org.br/categoria/musica-liturgica/",
+      "musicas.volunteerTitle": "Quer colocar seu dom a serviço?",
+      "musicas.volunteerText": "Converse com a secretaria sobre os grupos e as equipes de canto.",
+      "comunidades.label": "Nossas comunidades",
+      "comunidades.title": "A mesma fé. Muitos lugares para acolher.",
+      "comunidades.description": "Conheça a matriz e os grupos de comunidades que fazem parte da nossa paróquia.",
+      "comunidades.sourceLabel": "Comunidades conforme cadastro da Diocese",
+      "sacramentos.label": "Sacramentos e acolhimento",
+      "sacramentos.title": "A Igreja caminha com você.",
+      "sacramentos.description": "Em cada etapa da vida, um encontro com a fé e com a comunidade.",
+      "sacramentos.faqEyebrow": "DÚVIDAS FREQUENTES",
+      "sacramentos.faqTitle": "Como podemos ajudar?",
+      "avisos.label": "Avisos e notícias",
+      "avisos.title": "Acompanhe a vida da nossa paróquia.",
+      "avisos.description": "Informação que aproxima, encontros que fortalecem e histórias para compartilhar.",
+      "avisos.emptyTitle": "Novos avisos em breve",
+      "avisos.emptyText": "A equipe da paróquia publicará as novidades por aqui.",
+      "galeria.label": "Galeria",
+      "galeria.title": "Nossa fé, nossas memórias.",
+      "galeria.description": "Imagens da comunidade, da matriz e dos momentos que fazem parte da nossa caminhada.",
+      "galeria.emptyTitle": "Nossa galeria está sendo preparada",
+      "galeria.emptyText": "Novos registros da comunidade aparecerão aqui.",
+      "contato.label": "Secretaria e contato",
+      "contato.title": "Estamos aqui para acolher você.",
+      "contato.description": "Tire suas dúvidas, peça orientações e encontre o melhor caminho para participar.",
+      "contato.eyebrow": "FALE COM A PARÓQUIA",
+      "contato.infoTitle": "Seu encontro com\na comunidade.",
+      "contato.sourceLabel": "Endereço e contato publicados pela Diocese",
+      "contato.photo": "/images/igreja-araticum.png",
+      "contato.photoAlt": "Igreja Matriz de São Vicente de Paulo à noite",
+      "contato.formTitle": "Vamos conversar?",
+      "favoritos.label": "Meus favoritos",
+      "favoritos.title": "Guarde o que aproxima você da fé.",
+      "favoritos.description": "Seus artigos, músicas e leituras salvos neste navegador, sempre por perto."
+    },
+    "massSchedule": [
+      {
+        "days": "Domingo",
+        "id": "domingo",
+        "times": "10h  · 19h"
+      }
+    ],
+    "history": [
+      {
+        "id": "primeiras-celebracoes",
+        "year": "1909",
+        "title": "As primeiras celebrações",
+        "text": "O histórico diocesano registra a bênção da primeira capela dedicada a São Vicente de Paulo em 29 de novembro."
+      },
+      {
+        "id": "criacao-da-paroquia",
+        "year": "2024",
+        "title": "Nasce a paróquia",
+        "text": "Em 13 de julho, a comunidade passa a viver uma nova etapa como Paróquia São Vicente de Paulo."
+      },
+      {
+        "id": "centro-paroquial",
+        "year": "2026",
+        "title": "Um novo espaço de acolhida",
+        "text": "O Centro Paroquial é inaugurado em 18 de julho, reunindo espaços de atendimento e atividades pastorais."
+      }
+    ],
+    "sacraments": [
+      {
+        "id": "batismo",
+        "title": "Batismo",
+        "text": "O início da caminhada cristã. Consulte a secretaria sobre a preparação, os documentos e as próximas celebrações."
+      },
+      {
+        "id": "catequese-e-eucaristia",
+        "title": "Catequese e Eucaristia",
+        "text": "Um caminho de encontro com Jesus. Saiba como participar da catequese e receber orientações para a Primeira Comunhão."
+      },
+      {
+        "id": "crisma",
+        "title": "Crisma",
+        "text": "Aprofundar a fé e renovar o compromisso com a comunidade. Consulte a formação e as inscrições."
+      },
+      {
+        "id": "matrimonio",
+        "title": "Matrimônio",
+        "text": "Uma história de amor vivida na fé. Entre em contato com antecedência para conhecer a preparação e as datas disponíveis."
+      },
+      {
+        "id": "reconciliacao",
+        "title": "Reconciliação",
+        "text": "Um encontro com a misericórdia de Deus. Confirme os horários de confissão e o atendimento do sacerdote."
+      },
+      {
+        "id": "visita-aos-enfermos",
+        "title": "Visita aos enfermos",
+        "text": "A presença da Igreja no cuidado e na oração. Peça informações sobre visita pastoral, comunhão e Unção dos Enfermos."
+      }
+    ],
+    "resources": [
+      {
+        "id": "liturgia",
+        "title": "Liturgia diária",
+        "subtitle": "Leituras, salmo e Evangelho",
+        "source": "Edições CNBB",
+        "url": "https://liturgiadiaria.edicoescnbb.com.br/"
+      },
+      {
+        "id": "evangelho",
+        "title": "Evangelho e reflexão",
+        "subtitle": "A Palavra para iluminar o dia",
+        "source": "Vatican News",
+        "url": "https://www.vaticannews.va/pt/palavra-do-dia.html"
+      },
+      {
+        "id": "santo",
+        "title": "Santo do dia",
+        "subtitle": "Vidas que inspiram nossa caminhada",
+        "source": "Vatican News",
+        "url": "https://www.vaticannews.va/pt/santo-do-dia.html"
+      },
+      {
+        "id": "oracoes",
+        "title": "Orações",
+        "subtitle": "Palavras para encontrar a paz",
+        "source": "Vatican News",
+        "url": "https://www.vaticannews.va/pt/oracoes.html"
+      }
+    ],
+    "faqs": [
+      {
+        "id": "batismo-ou-casamento",
+        "question": "Como faço para marcar um batismo ou casamento?",
+        "answer": "Fale com a secretaria para verificar as datas, a preparação e os documentos necessários. O envio de uma mensagem é uma consulta; a equipe confirmará o atendimento e o agendamento."
+      },
+      {
+        "id": "catequese-ou-pastoral",
+        "question": "Como participar da catequese ou de uma pastoral?",
+        "answer": "Conte à secretaria em qual comunidade você participa e qual atividade deseja conhecer. A equipe poderá orientar você sobre inscrições, encontros e responsáveis."
+      },
+      {
+        "id": "intencao-de-oracao",
+        "question": "Como pedir uma intenção de oração?",
+        "answer": "Na página da secretaria, selecione “Pedido de oração” e escreva sua intenção. O portal prepara uma mensagem de e-mail para você revisar e enviar; ela não é publicada no site."
+      },
+      {
+        "id": "contribuicao",
+        "question": "Como contribuir com a paróquia?",
+        "answer": "Consulte a secretaria sobre o dízimo, as ações de caridade e outras formas de contribuir. As orientações e os dados de contribuição devem ser confirmados diretamente com a equipe paroquial."
+      }
+    ],
+    "settings": {
+      "name": "Paróquia São Vicente de Paulo",
+      "shortName": "São Vicente de Paulo",
+      "location": "Araticum · Ubajara–CE",
+      "diocese": "Diocese de Tianguá",
+      "address": "Rua Camilo Ferreira, s/n, Araticum, Ubajara–CE, CEP 62350-000",
+      "email": "psvp.araticum@gmail.com",
+      "whatsapp": "",
+      "officeHours": "Segunda a sexta: 7h às 11h e 13h às 17h. Horário publicado pela Diocese; confirme com a secretaria antes de ir.",
+      "instagram": "",
+      "youtube": "",
+      "googleCalendarUrl": "",
+      "liveUrl": ""
+    },
+    "products": [],
+    "events": [],
+    "notices": [
+      {
+        "id": "centro-paroquial-2026",
+        "title": "Um novo Centro Paroquial para acolher e servir",
+        "excerpt": "Inaugurado em 18 de julho de 2026, o Centro Paroquial São Vicente de Paulo reúne espaços de atendimento, encontro e formação.",
+        "body": "A comunidade celebrou a inauguração e a bênção do Centro Paroquial São Vicente de Paulo em 18 de julho de 2026. A cerimônia foi presidida por Dom Francisco Edimilson Neves Ferreira, bispo de Tianguá. O novo prédio abriga a secretaria paroquial e ambientes destinados a reuniões, formação e atividades pastorais, ampliando as possibilidades de acolhida e serviço em Araticum. Leia a notícia completa no portal da Diocese.",
+        "date": "2026-07-18",
+        "category": "Nossa paróquia",
+        "image": "",
+        "url": "https://www.diocesedetiangua.org/noticias/par%C3%B3quia-s%C3%A3o-vicente-de-paulo-inaugura-novo-centro-paroquial-em-araticum",
+        "featured": true
+      },
+      {
+        "id": "acompanhe-a-paroquia",
+        "title": "Acompanhe a vida da paróquia",
+        "excerpt": "Um espaço para encontrar a programação, conhecer nossas comunidades e cultivar a fé no dia a dia.",
+        "body": "Seja bem-vindo! Este portal aproxima a comunidade da vida paroquial. Navegue pela agenda, conheça nossas comunidades e encontre recursos para rezar e cantar. As informações da secretaria, os avisos e o catálogo serão atualizados pela equipe da paróquia. Para orientações sobre atendimento e celebrações, entre em contato com a secretaria.",
+        "date": "",
+        "category": "Portal",
+        "image": "",
+        "url": "",
+        "featured": false
+      }
+    ],
+    "communities": [
+      {
+        "id": "matriz",
+        "name": "Matriz São Vicente de Paulo",
+        "localities": "Araticum",
+        "description": "Sede da paróquia, em Araticum. Um lugar de encontro para viver a fé em comunidade.",
+        "address": "Rua Camilo Ferreira, s/n, Araticum, Ubajara–CE",
+        "massNote": "Programação a confirmar com a secretaria."
+      },
+      {
+        "id": "conceicao-furnalhao",
+        "name": "Nossa Senhora da Conceição",
+        "localities": "Furnalhão e Lagoinha",
+        "description": "Conheça esta comunidade e acompanhe sua programação paroquial.",
+        "address": "",
+        "massNote": "Programação a confirmar com a secretaria."
+      },
+      {
+        "id": "gracas-siriema",
+        "name": "Nossa Senhora das Graças",
+        "localities": "Siriema e Oitizeiro",
+        "description": "Conheça esta comunidade e acompanhe sua programação paroquial.",
+        "address": "",
+        "massNote": "Programação a confirmar com a secretaria."
+      },
+      {
+        "id": "carmo-chapada",
+        "name": "Nossa Senhora do Carmo",
+        "localities": "Chapada, Chapada dos Ribeiros e Chapada dos Lourenço",
+        "description": "Conheça esta comunidade e acompanhe sua programação paroquial.",
+        "address": "",
+        "massNote": "Programação a confirmar com a secretaria."
+      },
+      {
+        "id": "luzia-albino",
+        "name": "Santa Luzia",
+        "localities": "Albino e Pedra Branca",
+        "description": "Conheça esta comunidade e acompanhe sua programação paroquial.",
+        "address": "",
+        "massNote": "Programação a confirmar com a secretaria."
+      },
+      {
+        "id": "aparecida-vila-nova",
+        "name": "Nossa Senhora Aparecida",
+        "localities": "Vila Nova, Sítio Pelado e Sítio Juá",
+        "description": "Conheça esta comunidade e acompanhe sua programação paroquial.",
+        "address": "",
+        "massNote": "Programação a confirmar com a secretaria."
+      },
+      {
+        "id": "francisco-rua-treze",
+        "name": "São Francisco",
+        "localities": "Rua Treze",
+        "description": "Conheça esta comunidade e acompanhe sua programação paroquial.",
+        "address": "",
+        "massNote": "Programação a confirmar com a secretaria."
+      }
+    ],
+    "music": [
+      {
+        "id": "santo-frei-fabreti",
+        "title": "Santo",
+        "artist": "Frei Fabreti",
+        "category": "Ordinário da missa",
+        "sourceUrl": "https://cnbbsul4.org.br/ordinario-santo/",
+        "audioUrl": "https://cdn.cnbbsul4.org.br/wp-content/uploads/2018/11/Santo-Frei-Fabretti.mp3",
+        "pdfUrl": "https://cdn.cnbbsul4.org.br/wp-content/uploads/2018/11/Santo-Frei-Fabretti.pdf"
+      },
+      {
+        "id": "alegrai-vos-no-senhor",
+        "title": "Alegrai-vos no Senhor",
+        "artist": "Miguel Philippi",
+        "category": "Advento · Canto de entrada",
+        "sourceUrl": "https://cnbbsul4.org.br/3o-domingo-do-advento/",
+        "audioUrl": "https://cdn.cnbbsul4.org.br/wp-content/uploads/2017/12/3%C2%BA-domingo-Alegrai-vos-no-Senhor.mp3",
+        "pdfUrl": "https://cdn.cnbbsul4.org.br/wp-content/uploads/2017/12/Alegrai-vos-no-Senhor.pdf"
+      }
+    ],
+    "gallery": [
+      {
+        "id": "igreja-matriz-araticum",
+        "src": "/images/igreja-araticum.png",
+        "caption": "Igreja Matriz de São Vicente de Paulo, em Araticum."
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+name: Publicar portal da paróquia
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obter os arquivos
+        uses: actions/checkout@v6
+      - name: Preparar o projeto e o conteúdo atual
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import shutil, zipfile
+          with zipfile.ZipFile('portal-source.zip') as archive:
+              target = Path('.portal').resolve()
+              for name in archive.namelist():
+                  if not (target / name).resolve().is_relative_to(target):
+                      raise ValueError('Caminho inválido no projeto')
+              archive.extractall(target)
+          current = Path('public/data/content.json')
+          if not current.is_file():
+              raise FileNotFoundError('Conteúdo atualizado do portal não encontrado')
+          shutil.copy2(current, target / 'public/data/content.json')
+          uploads = Path('public/uploads')
+          if uploads.is_dir():
+              shutil.copytree(uploads, target / 'public/uploads', dirs_exist_ok=True)
+          PY
+      - name: Preparar Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: .portal/package-lock.json
+      - name: Instalar dependências
+        run: npm ci
+        working-directory: .portal
+      - name: Conferir dados, agenda e gestão
+        run: npm test
+        working-directory: .portal
+      - name: Configurar GitHub Pages
+        id: pages
+        uses: actions/configure-pages@v5
+      - name: Compilar portal
+        run: npm run build
+        working-directory: .portal
+        env:
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}/
+          VITE_GITHUB_OWNER: ${{ github.repository_owner }}
+          VITE_GITHUB_REPO: ${{ github.event.repository.name }}
+          VITE_GITHUB_BRANCH: main
+          VITE_SITE_URL: ${{ steps.pages.outputs.base_url }}/
+      - name: Preparar publicação
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: .portal/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicar
+        id: deployment
+        uses: actions/deploy-pages@v4
