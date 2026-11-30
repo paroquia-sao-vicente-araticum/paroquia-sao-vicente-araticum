@@ -46,7 +46,21 @@
         "featured": true
       }
     ],
-    "events": [],
+    "events": [
+      {
+        "id": "6cf60851-1330-4cea-b4de-e899a8feef1b",
+        "title": "Santa Missa",
+        "type": "missa",
+        "communityId": "conceicao-furnalhao",
+        "date": "2026-12-01",
+        "time": "19:00",
+        "endTime": "20:00",
+        "recurrence": "none",
+        "weekdays": [],
+        "description": "Festejos",
+        "confirmed": true
+      }
+    ],
     "notices": [
       {
         "id": "centro-paroquial-2026",
@@ -413,6 +427,6 @@
       }
     ]
   },
-  "revision": 11,
-  "updatedAt": "2026-11-30T17:30:52.790Z"
+  "revision": 12,
+  "updatedAt": "2026-11-30T17:49:28.193Z"
 }
