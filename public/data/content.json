@@ -57,7 +57,7 @@
         "endTime": "20:00",
         "recurrence": "none",
         "weekdays": [],
-        "description": "Festejos",
+        "description": "Festejo",
         "confirmed": true
       }
     ],
@@ -427,6 +427,6 @@
       }
     ]
   },
-  "revision": 12,
-  "updatedAt": "2026-11-30T17:49:28.193Z"
+  "revision": 13,
+  "updatedAt": "2026-11-30T17:49:36.156Z"
 }
