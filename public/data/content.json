@@ -118,7 +118,7 @@
       }
     ],
     "content": {
-      "geral.logo": "",
+      "geral.logo": "https://raw.githubusercontent.com/paroquia-sao-vicente-araticum/paroquia-sao-vicente-araticum/d52a57dbf79d5da3fcf12c42cdacbc4204236a1c/public/uploads/eb6ca049-7e03-4f58-a760-26e0da29603d-azul-1.jpg",
       "geral.primaryColor": "#102d42",
       "geral.accentColor": "#b68a44",
       "geral.dioceseUrl": "https://www.diocesedetiangua.org/",
@@ -393,6 +393,6 @@
       }
     ]
   },
-  "revision": 4,
-  "updatedAt": "2026-11-30T14:42:37.281Z"
+  "revision": 5,
+  "updatedAt": "2026-11-30T16:46:04.713Z"
 }
