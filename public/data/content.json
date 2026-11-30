@@ -26,6 +26,16 @@
         "featured": true
       },
       {
+        "id": "cc228f9c-a4af-442a-8fcd-f3142b4df3ad",
+        "name": "São Vicente de Paulo",
+        "category": "Imagens",
+        "description": "Imagem religiosa de São Vicente de Paulo (20 cm), confeccionada em material resistente e pintada à mão com rico acabamento em preto e dourado. Ideal para altares, oratórios ou para presentear com fé e devoção.",
+        "price": 79.99,
+        "stock": "available",
+        "image": "https://raw.githubusercontent.com/paroquia-sao-vicente-araticum/paroquia-sao-vicente-araticum/58890335185c9d7c90d8b73cd881623c0719c7e4/public/uploads/f6ea30a1-1388-47d4-b1f9-a29f42d00fa9-1000055512.jpg",
+        "featured": true
+      },
+      {
         "id": "b1d343ce-9f65-42f6-8288-e56dd702af52",
         "name": "Crucifixo de Mesa",
         "category": "Crucifixos",
@@ -403,6 +413,6 @@
       }
     ]
   },
-  "revision": 9,
-  "updatedAt": "2026-11-30T17:20:22.805Z"
+  "revision": 10,
+  "updatedAt": "2026-11-30T17:25:10.646Z"
 }
