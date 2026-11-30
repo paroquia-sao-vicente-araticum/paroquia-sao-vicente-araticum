@@ -109,26 +109,7 @@
         "massNote": "Programação a confirmar com a secretaria."
       }
     ],
-    "music": [
-      {
-        "id": "santo-frei-fabreti",
-        "title": "Santo",
-        "artist": "Frei Fabreti",
-        "category": "Ordinário da missa",
-        "sourceUrl": "https://cnbbsul4.org.br/ordinario-santo/",
-        "audioUrl": "https://cdn.cnbbsul4.org.br/wp-content/uploads/2018/11/Santo-Frei-Fabretti.mp3",
-        "pdfUrl": "https://cdn.cnbbsul4.org.br/wp-content/uploads/2018/11/Santo-Frei-Fabretti.pdf"
-      },
-      {
-        "id": "alegrai-vos-no-senhor",
-        "title": "Alegrai-vos no Senhor",
-        "artist": "Miguel Philippi",
-        "category": "Advento · Canto de entrada",
-        "sourceUrl": "https://cnbbsul4.org.br/3o-domingo-do-advento/",
-        "audioUrl": "https://cdn.cnbbsul4.org.br/wp-content/uploads/2017/12/3%C2%BA-domingo-Alegrai-vos-no-Senhor.mp3",
-        "pdfUrl": "https://cdn.cnbbsul4.org.br/wp-content/uploads/2017/12/Alegrai-vos-no-Senhor.pdf"
-      }
-    ],
+    "music": [],
     "gallery": [
       {
         "id": "igreja-matriz-araticum",
@@ -412,6 +393,6 @@
       }
     ]
   },
-  "revision": 3,
-  "updatedAt": "2026-11-30T14:30:36.716Z"
+  "revision": 4,
+  "updatedAt": "2026-11-30T14:42:37.281Z"
 }
