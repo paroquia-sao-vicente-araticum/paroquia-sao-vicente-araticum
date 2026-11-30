@@ -1,7 +1,141 @@
 {
-  "revision": 2,
-  "updatedAt": "2026-11-30T11:46:38.585Z",
   "data": {
+    "settings": {
+      "name": "Paróquia São Vicente de Paulo",
+      "shortName": "São Vicente de Paulo",
+      "location": "Araticum · Ubajara–CE",
+      "diocese": "Diocese de Tianguá",
+      "address": "Rua Camilo Ferreira, s/n, Araticum, Ubajara–CE, CEP 62350-000",
+      "email": "psvp.araticum@gmail.com",
+      "whatsapp": "",
+      "officeHours": "Segunda a sexta: 7h às 11h e 13h às 17h. Horário publicado pela Diocese; confirme com a secretaria antes de ir.",
+      "instagram": "",
+      "youtube": "",
+      "googleCalendarUrl": "",
+      "liveUrl": ""
+    },
+    "products": [
+      {
+        "id": "39c2c576-aa76-407d-9868-118cc57208ce",
+        "name": "Nossa Senhora Das Graças",
+        "category": "Imagens",
+        "description": "material gesso, obs: Não é benzida é necessário pedir ao padre.",
+        "price": 40,
+        "stock": "available",
+        "image": "https://raw.githubusercontent.com/paroquia-sao-vicente-araticum/paroquia-sao-vicente-araticum/fac733d447fc0dee485c42da3d6139ddfd193589/public/uploads/97c8dbe2-3f85-4e70-801d-00aadb6fdae1-680f3bb6-398f-40bc-8e47-a9e52d1639c1.jpg",
+        "featured": true
+      }
+    ],
+    "events": [],
+    "notices": [
+      {
+        "id": "centro-paroquial-2026",
+        "title": "Um novo Centro Paroquial para acolher e servir",
+        "excerpt": "Inaugurado em 18 de julho de 2026, o Centro Paroquial São Vicente de Paulo reúne espaços de atendimento, encontro e formação.",
+        "body": "A comunidade celebrou a inauguração e a bênção do Centro Paroquial São Vicente de Paulo em 18 de julho de 2026. A cerimônia foi presidida por Dom Francisco Edimilson Neves Ferreira, bispo de Tianguá. O novo prédio abriga a secretaria paroquial e ambientes destinados a reuniões, formação e atividades pastorais, ampliando as possibilidades de acolhida e serviço em Araticum. Leia a notícia completa no portal da Diocese.",
+        "date": "2026-07-18",
+        "category": "Nossa paróquia",
+        "image": "",
+        "url": "https://www.diocesedetiangua.org/noticias/par%C3%B3quia-s%C3%A3o-vicente-de-paulo-inaugura-novo-centro-paroquial-em-araticum",
+        "featured": true
+      },
+      {
+        "id": "acompanhe-a-paroquia",
+        "title": "Acompanhe a vida da paróquia",
+        "excerpt": "Um espaço para encontrar a programação, conhecer nossas comunidades e cultivar a fé no dia a dia.",
+        "body": "Seja bem-vindo! Este portal aproxima a comunidade da vida paroquial. Navegue pela agenda, conheça nossas comunidades e encontre recursos para rezar e cantar. As informações da secretaria, os avisos e o catálogo serão atualizados pela equipe da paróquia. Para orientações sobre atendimento e celebrações, entre em contato com a secretaria.",
+        "date": "",
+        "category": "Portal",
+        "image": "",
+        "url": "",
+        "featured": false
+      }
+    ],
+    "communities": [
+      {
+        "id": "matriz",
+        "name": "Matriz São Vicente de Paulo",
+        "localities": "Araticum",
+        "description": "Sede da paróquia, em Araticum. Um lugar de encontro para viver a fé em comunidade.",
+        "address": "Rua Camilo Ferreira, s/n, Araticum, Ubajara–CE",
+        "massNote": "Programação a confirmar com a secretaria."
+      },
+      {
+        "id": "conceicao-furnalhao",
+        "name": "Nossa Senhora da Conceição",
+        "localities": "Furnalhão e Lagoinha",
+        "description": "Conheça esta comunidade e acompanhe sua programação paroquial.",
+        "address": "",
+        "massNote": "Programação a confirmar com a secretaria."
+      },
+      {
+        "id": "gracas-siriema",
+        "name": "Nossa Senhora das Graças",
+        "localities": "Siriema e Oitizeiro",
+        "description": "Conheça esta comunidade e acompanhe sua programação paroquial.",
+        "address": "",
+        "massNote": "Programação a confirmar com a secretaria."
+      },
+      {
+        "id": "carmo-chapada",
+        "name": "Nossa Senhora do Carmo",
+        "localities": "Chapada, Chapada dos Ribeiros e Chapada dos Lourenço",
+        "description": "Conheça esta comunidade e acompanhe sua programação paroquial.",
+        "address": "",
+        "massNote": "Programação a confirmar com a secretaria."
+      },
+      {
+        "id": "luzia-albino",
+        "name": "Santa Luzia",
+        "localities": "Albino e Pedra Branca",
+        "description": "Conheça esta comunidade e acompanhe sua programação paroquial.",
+        "address": "",
+        "massNote": "Programação a confirmar com a secretaria."
+      },
+      {
+        "id": "aparecida-vila-nova",
+        "name": "Nossa Senhora Aparecida",
+        "localities": "Vila Nova, Sítio Pelado e Sítio Juá",
+        "description": "Conheça esta comunidade e acompanhe sua programação paroquial.",
+        "address": "",
+        "massNote": "Programação a confirmar com a secretaria."
+      },
+      {
+        "id": "francisco-rua-treze",
+        "name": "São Francisco",
+        "localities": "Rua Treze",
+        "description": "Conheça esta comunidade e acompanhe sua programação paroquial.",
+        "address": "",
+        "massNote": "Programação a confirmar com a secretaria."
+      }
+    ],
+    "music": [
+      {
+        "id": "santo-frei-fabreti",
+        "title": "Santo",
+        "artist": "Frei Fabreti",
+        "category": "Ordinário da missa",
+        "sourceUrl": "https://cnbbsul4.org.br/ordinario-santo/",
+        "audioUrl": "https://cdn.cnbbsul4.org.br/wp-content/uploads/2018/11/Santo-Frei-Fabretti.mp3",
+        "pdfUrl": "https://cdn.cnbbsul4.org.br/wp-content/uploads/2018/11/Santo-Frei-Fabretti.pdf"
+      },
+      {
+        "id": "alegrai-vos-no-senhor",
+        "title": "Alegrai-vos no Senhor",
+        "artist": "Miguel Philippi",
+        "category": "Advento · Canto de entrada",
+        "sourceUrl": "https://cnbbsul4.org.br/3o-domingo-do-advento/",
+        "audioUrl": "https://cdn.cnbbsul4.org.br/wp-content/uploads/2017/12/3%C2%BA-domingo-Alegrai-vos-no-Senhor.mp3",
+        "pdfUrl": "https://cdn.cnbbsul4.org.br/wp-content/uploads/2017/12/Alegrai-vos-no-Senhor.pdf"
+      }
+    ],
+    "gallery": [
+      {
+        "id": "igreja-matriz-araticum",
+        "src": "/images/igreja-araticum.png",
+        "caption": "Igreja Matriz de São Vicente de Paulo, em Araticum."
+      }
+    ],
     "content": {
       "geral.logo": "",
       "geral.primaryColor": "#102d42",
@@ -168,8 +302,8 @@
     },
     "massSchedule": [
       {
-        "days": "Domingo",
         "id": "domingo",
+        "days": "Domingo",
         "times": "10h  · 19h"
       }
     ],
@@ -276,131 +410,8 @@
         "question": "Como contribuir com a paróquia?",
         "answer": "Consulte a secretaria sobre o dízimo, as ações de caridade e outras formas de contribuir. As orientações e os dados de contribuição devem ser confirmados diretamente com a equipe paroquial."
       }
-    ],
-    "settings": {
-      "name": "Paróquia São Vicente de Paulo",
-      "shortName": "São Vicente de Paulo",
-      "location": "Araticum · Ubajara–CE",
-      "diocese": "Diocese de Tianguá",
-      "address": "Rua Camilo Ferreira, s/n, Araticum, Ubajara–CE, CEP 62350-000",
-      "email": "psvp.araticum@gmail.com",
-      "whatsapp": "",
-      "officeHours": "Segunda a sexta: 7h às 11h e 13h às 17h. Horário publicado pela Diocese; confirme com a secretaria antes de ir.",
-      "instagram": "",
-      "youtube": "",
-      "googleCalendarUrl": "",
-      "liveUrl": ""
-    },
-    "products": [],
-    "events": [],
-    "notices": [
-      {
-        "id": "centro-paroquial-2026",
-        "title": "Um novo Centro Paroquial para acolher e servir",
-        "excerpt": "Inaugurado em 18 de julho de 2026, o Centro Paroquial São Vicente de Paulo reúne espaços de atendimento, encontro e formação.",
-        "body": "A comunidade celebrou a inauguração e a bênção do Centro Paroquial São Vicente de Paulo em 18 de julho de 2026. A cerimônia foi presidida por Dom Francisco Edimilson Neves Ferreira, bispo de Tianguá. O novo prédio abriga a secretaria paroquial e ambientes destinados a reuniões, formação e atividades pastorais, ampliando as possibilidades de acolhida e serviço em Araticum. Leia a notícia completa no portal da Diocese.",
-        "date": "2026-07-18",
-        "category": "Nossa paróquia",
-        "image": "",
-        "url": "https://www.diocesedetiangua.org/noticias/par%C3%B3quia-s%C3%A3o-vicente-de-paulo-inaugura-novo-centro-paroquial-em-araticum",
-        "featured": true
-      },
-      {
-        "id": "acompanhe-a-paroquia",
-        "title": "Acompanhe a vida da paróquia",
-        "excerpt": "Um espaço para encontrar a programação, conhecer nossas comunidades e cultivar a fé no dia a dia.",
-        "body": "Seja bem-vindo! Este portal aproxima a comunidade da vida paroquial. Navegue pela agenda, conheça nossas comunidades e encontre recursos para rezar e cantar. As informações da secretaria, os avisos e o catálogo serão atualizados pela equipe da paróquia. Para orientações sobre atendimento e celebrações, entre em contato com a secretaria.",
-        "date": "",
-        "category": "Portal",
-        "image": "",
-        "url": "",
-        "featured": false
-      }
-    ],
-    "communities": [
-      {
-        "id": "matriz",
-        "name": "Matriz São Vicente de Paulo",
-        "localities": "Araticum",
-        "description": "Sede da paróquia, em Araticum. Um lugar de encontro para viver a fé em comunidade.",
-        "address": "Rua Camilo Ferreira, s/n, Araticum, Ubajara–CE",
-        "massNote": "Programação a confirmar com a secretaria."
-      },
-      {
-        "id": "conceicao-furnalhao",
-        "name": "Nossa Senhora da Conceição",
-        "localities": "Furnalhão e Lagoinha",
-        "description": "Conheça esta comunidade e acompanhe sua programação paroquial.",
-        "address": "",
-        "massNote": "Programação a confirmar com a secretaria."
-      },
-      {
-        "id": "gracas-siriema",
-        "name": "Nossa Senhora das Graças",
-        "localities": "Siriema e Oitizeiro",
-        "description": "Conheça esta comunidade e acompanhe sua programação paroquial.",
-        "address": "",
-        "massNote": "Programação a confirmar com a secretaria."
-      },
-      {
-        "id": "carmo-chapada",
-        "name": "Nossa Senhora do Carmo",
-        "localities": "Chapada, Chapada dos Ribeiros e Chapada dos Lourenço",
-        "description": "Conheça esta comunidade e acompanhe sua programação paroquial.",
-        "address": "",
-        "massNote": "Programação a confirmar com a secretaria."
-      },
-      {
-        "id": "luzia-albino",
-        "name": "Santa Luzia",
-        "localities": "Albino e Pedra Branca",
-        "description": "Conheça esta comunidade e acompanhe sua programação paroquial.",
-        "address": "",
-        "massNote": "Programação a confirmar com a secretaria."
-      },
-      {
-        "id": "aparecida-vila-nova",
-        "name": "Nossa Senhora Aparecida",
-        "localities": "Vila Nova, Sítio Pelado e Sítio Juá",
-        "description": "Conheça esta comunidade e acompanhe sua programação paroquial.",
-        "address": "",
-        "massNote": "Programação a confirmar com a secretaria."
-      },
-      {
-        "id": "francisco-rua-treze",
-        "name": "São Francisco",
-        "localities": "Rua Treze",
-        "description": "Conheça esta comunidade e acompanhe sua programação paroquial.",
-        "address": "",
-        "massNote": "Programação a confirmar com a secretaria."
-      }
-    ],
-    "music": [
-      {
-        "id": "santo-frei-fabreti",
-        "title": "Santo",
-        "artist": "Frei Fabreti",
-        "category": "Ordinário da missa",
-        "sourceUrl": "https://cnbbsul4.org.br/ordinario-santo/",
-        "audioUrl": "https://cdn.cnbbsul4.org.br/wp-content/uploads/2018/11/Santo-Frei-Fabretti.mp3",
-        "pdfUrl": "https://cdn.cnbbsul4.org.br/wp-content/uploads/2018/11/Santo-Frei-Fabretti.pdf"
-      },
-      {
-        "id": "alegrai-vos-no-senhor",
-        "title": "Alegrai-vos no Senhor",
-        "artist": "Miguel Philippi",
-        "category": "Advento · Canto de entrada",
-        "sourceUrl": "https://cnbbsul4.org.br/3o-domingo-do-advento/",
-        "audioUrl": "https://cdn.cnbbsul4.org.br/wp-content/uploads/2017/12/3%C2%BA-domingo-Alegrai-vos-no-Senhor.mp3",
-        "pdfUrl": "https://cdn.cnbbsul4.org.br/wp-content/uploads/2017/12/Alegrai-vos-no-Senhor.pdf"
-      }
-    ],
-    "gallery": [
-      {
-        "id": "igreja-matriz-araticum",
-        "src": "/images/igreja-araticum.png",
-        "caption": "Igreja Matriz de São Vicente de Paulo, em Araticum."
-      }
     ]
-  }
+  },
+  "revision": 3,
+  "updatedAt": "2026-11-30T14:30:36.716Z"
 }
