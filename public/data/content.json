@@ -534,7 +534,7 @@
       "inicio.heroDescription": "Em Araticum, caminhamos juntos na oração,\nna partilha e no serviço ao próximo.",
       "inicio.heroImage": "/images/igreja-araticum.png",
       "inicio.heroImageAlt": "Celebração em frente à Igreja Matriz de São Vicente de Paulo, iluminada à noite, em Araticum",
-      "inicio.heroPrimaryButton": "Horários de missas",
+      "inicio.heroPrimaryButton": "Santa Missa - Horários",
       "inicio.heroSecondaryButton": "Conheça a paróquia",
       "inicio.showQuickLinks": "true",
       "inicio.quickAgenda": "Encontre sua celebração",
@@ -787,6 +787,6 @@
       }
     ]
   },
-  "revision": 17,
-  "updatedAt": "2026-12-01T14:19:44.996Z"
+  "revision": 18,
+  "updatedAt": "2026-12-01T16:54:06.540Z"
 }
