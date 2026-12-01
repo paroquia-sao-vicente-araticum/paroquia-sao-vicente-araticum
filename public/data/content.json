@@ -141,6 +141,15 @@
         "description": "Conheça esta comunidade e acompanhe sua programação paroquial.",
         "address": "",
         "massNote": "Programação a confirmar com a secretaria."
+      },
+      {
+        "id": "05bc37a8-50ba-4707-86e3-5d433b35f1a4",
+        "name": "Nossa Senhora de Fátima",
+        "localities": "Ipuzinho",
+        "description": "Conheça esta comunidade e acompanhe sua programação paroquial.",
+        "address": "",
+        "massNote": "",
+        "isMatrix": false
       }
     ],
     "music": [],
@@ -427,6 +436,6 @@
       }
     ]
   },
-  "revision": 15,
-  "updatedAt": "2026-12-01T11:42:03.160Z"
+  "revision": 16,
+  "updatedAt": "2026-12-01T14:18:18.499Z"
 }
