@@ -44,6 +44,16 @@
         "stock": "available",
         "image": "https://raw.githubusercontent.com/paroquia-sao-vicente-araticum/paroquia-sao-vicente-araticum/95bb79f6f08eba90463532fd70206712637b0b84/public/uploads/0b62306b-d417-44e2-b904-ec2beb52e360-1000055505.jpg",
         "featured": true
+      },
+      {
+        "id": "b1ac45a9-a825-43ad-9cb4-c0185606cb15",
+        "name": "Nossa Senhora Grávida",
+        "category": "Imagens",
+        "description": "Pintura artesanal com túnica rosa, manto azul e detalhes em dourado. Base firme em acabamento marmorizado escuro, ideal para mesas, estantes ou cantinho de oração.",
+        "price": 40,
+        "stock": "low",
+        "image": "https://raw.githubusercontent.com/paroquia-sao-vicente-araticum/paroquia-sao-vicente-araticum/cf66edfc66aa7df12242d7c9fd622a412fab2b14/public/uploads/6cfd9720-a25a-4b4c-9cf9-3ce9fab02e0d-1000055978.jpg",
+        "featured": true
       }
     ],
     "events": [
@@ -788,6 +798,6 @@
       }
     ]
   },
-  "revision": 20,
-  "updatedAt": "2026-12-01T18:14:02.682Z"
+  "revision": 21,
+  "updatedAt": "2026-12-01T18:47:08.372Z"
 }
