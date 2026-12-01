@@ -54,6 +54,16 @@
         "stock": "low",
         "image": "https://raw.githubusercontent.com/paroquia-sao-vicente-araticum/paroquia-sao-vicente-araticum/cf66edfc66aa7df12242d7c9fd622a412fab2b14/public/uploads/6cfd9720-a25a-4b4c-9cf9-3ce9fab02e0d-1000055978.jpg",
         "featured": true
+      },
+      {
+        "id": "1546de20-5a88-41f5-9ed5-d212922cece1",
+        "name": "Carlo Acutis",
+        "category": "Imagens",
+        "description": "",
+        "price": 20,
+        "stock": "available",
+        "image": "https://raw.githubusercontent.com/paroquia-sao-vicente-araticum/paroquia-sao-vicente-araticum/2f1b554ab6dd023a81f2abbdcbda5ca7dc208a66/public/uploads/e34ea35a-ce74-4fca-8b55-98c259c5245e-1000055981.jpg",
+        "featured": true
       }
     ],
     "events": [
@@ -798,6 +808,6 @@
       }
     ]
   },
-  "revision": 21,
-  "updatedAt": "2026-12-01T18:47:08.372Z"
+  "revision": 22,
+  "updatedAt": "2026-12-01T21:57:35.618Z"
 }
